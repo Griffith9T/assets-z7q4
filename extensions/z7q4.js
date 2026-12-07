@@ -1,4 +1,4 @@
-var SAMPLE_URL = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4";
+var SAMPLE_URL = "https://www.w3schools.com/html/mov_bbb.mp4";
 var TITLES = [
   { id: "sample-movie", name: "Sample Movie", year: 2024, episodes: 1 }
 ];
