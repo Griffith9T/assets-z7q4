@@ -1,4 +1,4 @@
-var SAMPLE_URL = "https://www.w3schools.com/html/mov_bbb.mp4";
+var SAMPLE_URL = "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8";
 var TITLES = [
   { id: "sample-movie", name: "Sample Movie", year: 2024, episodes: 1 }
 ];
@@ -53,11 +53,11 @@ var Provider = {
   getPlayerLinks: function (titleId, groupId, episodeId) {
     return [{
       url: SAMPLE_URL,
-      type: "DIRECT_MP4",
-      quality: "480p",
+      type: "DIRECT_HLS",
+      quality: "720p",
       headers: {},
       playerName: "Sample",
-      translation: "HardSub",
+      translation: "None",
       segments: [],
       videoId: null,
       subtitles: []
