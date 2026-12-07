@@ -54,10 +54,10 @@ var Provider = {
     return [{
       url: SAMPLE_URL,
       type: "DIRECT_MP4",
-      quality: "Sample",
+      quality: "480p",
       headers: {},
       playerName: "Sample",
-      translation: "None",
+      translation: "HardSub",
       segments: [],
       videoId: null,
       subtitles: []
